@@ -1,0 +1,19 @@
+[
+  {
+    "question": "Which of the following best describes en3350?",
+    "options": [
+      "●\n \nFR2.3:\n \nAutomatically\n \nhighlight\n \npotential\n \nhotspots\n \nand\n \ndeviations\n \nbased\n \non\n \nthresholds.",
+      "Generate\n \na\n \nmaintenance\n \nrecord\n \nsheet\n \nwith\n \nmarked\n \nanomalies\n \nand\n \neditable\n \nfields\n \nThis project will be executed in four phases, and your solution must support the flow of data and insights \nacross\n \nall\n \nof\n \nthem.",
+      "Department\n \nof\n \nElectronic\n \n&\n \nTelecommunication\n \nEngineering\n \n(EN)\n \nDepartment\n \nof\n \nBiomedical\n \nEngineering\n \n(BM)\n \nUniversity\n \nof\n \nMoratuwa\n \nChallenge\n \nOutline\n \n \nEN3350\n \n-\n \nSoftware\n \nDesign\n \nCompetition\n \nLast\n \nModiﬁed:\n \n \nJul 13, 2025\n \n \n \nTABLE\n \nOF\n \nCONTENTS\n  \n1.",
+      "Department\n \nof\n \nElectronic\n \n&\n \nTelecommunication\n \nEngineering\n \n(EN)\n \nDepartment\n \nof\n \nBiomedical\n \nEngineering\n \n(BM)\n \nUniversity\n \nof\n \nMoratuwa\n \nChallenge\n \nOutline\n \n \nEN3350\n \n-\n \nSoftwa..."
+    ],
+    "correct_answer": 3,
+    "correct_text": "Department\n \nof\n \nElectronic\n \n&\n \nTelecommunication\n \nEngineering\n \n(EN)\n \nDepartment\n \nof\n \nBiomedical\n \nEngineering\n \n(BM)\n \nUniversity\n \nof\n \nMoratuwa\n \nChallenge\n \nOutline\n \n \nEN3350\n \n-\n \nSoftwa...",
+    "type": "concept",
+    "concept": "en3350",
+    "source_metadata": {
+      "filename": "In21-EN3350-Challenge_Outline.pdf",
+      "upload_time": "2025-12-05T13:26:10.745867"
+    }
+  }
+]

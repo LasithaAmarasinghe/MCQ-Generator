@@ -1,0 +1,87 @@
+[
+  {
+    "question": "What is Figure 1?",
+    "options": [
+      "Figure 2: BER vs CP Plot\nEN4384 Workshop 2\nTask 3: Frequency-Selective Channel Equalization\nFigure 3: Effect of Frequency-Selective Channel Equalization\nEN4384 Workshop 2\nQuestions and Answers\n1.",
+      "BER vs SNR plot",
+      "Electronic and Telecommunication Engineering\nUniversity of Moratuwa, Sri Lanka\nEN4384 - Wireless and\nMobile Communications\nWorkshop 2\nA.A.W.L.R.Amarasinghe 210031H\nThis report is submitted as a partial fulfillment of module EN4384\n2025.12.04\nEN4384 Workshop 2\nFigures\nTask 1: Baseband OFDM Implementation (AWGN Channel)\nFigure 1 shows how BER exponentially reduces with SNR in a OFDM system.",
+      "Figure 1: BER vs SNR plot\nTask 2: Effect of Cyclic Prefix Length\nFigure 2 shows that how BER changes across CP lengths."
+    ],
+    "correct_answer": 1,
+    "correct_text": "BER vs SNR plot",
+    "type": "definition",
+    "concept": "Figure 1",
+    "source_metadata": {
+      "filename": "Wireless_Workshop_2.pdf",
+      "upload_time": "2025-12-05T13:32:57.321627"
+    }
+  },
+  {
+    "question": "Which of the following best describes equalization process?",
+    "options": [
+      "Electronic and Telecommunication Engineering\nUniversity of Moratuwa, Sri Lanka\nEN4384 - Wireless and\nMobile Communications\nWorkshop 2\nA.A.W.L.R.Amarasinghe 210031H\nThis report is submitted as a partial fulfillment of module EN4384\n2025.12.04\nEN4384 Workshop 2\nFigures\nTask 1: Baseband OFDM Implementation (AWGN Channel)\nFigure 1 shows how BER exponentially reduces with SNR in a OFDM system.",
+      "•Shorter CP:\nA shorter cyclic prefix increases the proportion of the symbol used for data transmission,\nimproving bandwidth efficiency.",
+      "Improved Frequency Selectivity\nFor a fixed system bandwidth (B), the subcarrier spacing (∆f) decreases with higher N, resulting in\na flatter channel response. This improves signal clarity and allows a...",
+      "Consider the k-th subcarrier of an OFDM symbol, given by\nsk(t) =ej2πk∆ft,0≤t≤T sym\nThe subcarrier spacing is chosen as:\n∆f=1\nTsym\nwhereT symis the OFDM symbol duration."
+    ],
+    "correct_answer": 2,
+    "correct_text": "Improved Frequency Selectivity\nFor a fixed system bandwidth (B), the subcarrier spacing (∆f) decreases with higher N, resulting in\na flatter channel response. This improves signal clarity and allows a...",
+    "type": "concept",
+    "concept": "equalization process",
+    "source_metadata": {
+      "filename": "Wireless_Workshop_2.pdf",
+      "upload_time": "2025-12-05T13:32:57.321627"
+    }
+  },
+  {
+    "question": "Fill in the blank: Although their _____ in the\nfrequency domain, OFDM subcarriers maintainorthogonalitydue to precise frequency spacing.",
+    "options": [
+      "intersection",
+      "convergence",
+      "spectra overlap",
+      "spectrum"
+    ],
+    "correct_answer": 2,
+    "correct_text": "spectra overlap",
+    "type": "fill_blank",
+    "concept": "spectra overlap",
+    "source_metadata": {
+      "filename": "Wireless_Workshop_2.pdf",
+      "upload_time": "2025-12-05T13:32:57.321627"
+    }
+  },
+  {
+    "question": "What is Figure 1?",
+    "options": [
+      "Robustness to\nMultipathExcellent robustness, as each sub-\ncarrier experiences flat fading, al-\nlowing for more reliable reception\neven in environments with signifi-\ncant multipath effects.Poorer robustness; wideband fading\ncan cause ISI, which significantly im-\npacts system performance in multi-\npath environments.",
+      "Figure 1: BER vs SNR plot\nTask 2: Effect of Cyclic Prefix Length\nFigure 2 shows that how BER changes across CP lengths.",
+      "Figure 2: BER vs CP Plot\nEN4384 Workshop 2\nTask 3: Frequency-Selective Channel Equalization\nFigure 3: Effect of Frequency-Selective Channel Equalization\nEN4384 Workshop 2\nQuestions and Answers\n1.",
+      "BER vs SNR plot"
+    ],
+    "correct_answer": 3,
+    "correct_text": "BER vs SNR plot",
+    "type": "definition",
+    "concept": "Figure 1",
+    "source_metadata": {
+      "filename": "Wireless_Workshop_2.pdf",
+      "upload_time": "2025-12-05T13:32:57.321627"
+    }
+  },
+  {
+    "question": "Fill in the blank: Why does OFDM maintain _____ overlapping subcar-\nriers?",
+    "options": [
+      "perpendicularity",
+      "scorn",
+      "orthogonality despite",
+      "disdain"
+    ],
+    "correct_answer": 2,
+    "correct_text": "orthogonality despite",
+    "type": "fill_blank",
+    "concept": "orthogonality despite",
+    "source_metadata": {
+      "filename": "Wireless_Workshop_2.pdf",
+      "upload_time": "2025-12-05T13:32:57.321627"
+    }
+  }
+]
